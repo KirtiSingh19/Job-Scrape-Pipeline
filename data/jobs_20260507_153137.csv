@@ -1,0 +1,11 @@
+job_title,company_name,location,salary,job_description,posting_date,job_link,salary_numeric
+Python Developer,TechNova,Remote,₹600000 per year,Build APIs and automation workflows.,2026-05-01,https://example.com/jobs/python-developer-1,600000
+Backend Developer,CloudAxis,Remote,₹700000 per year,Create backend services and integrations.,2026-05-01,https://example.com/jobs/backend-developer-1,700000
+Python Developer,CodeBridge,Noida,₹650000 per year,Develop backend tools in Python.,2026-05-02,https://example.com/jobs/python-developer-2,650000
+Java Developer,ByteForge,Chennai,₹620000 per year,Maintain Java services.,2026-05-02,https://example.com/jobs/java-developer-1,620000
+Backend Developer,StackMint,Remote,₹720000 per year,Own backend APIs and services.,2026-05-02,https://example.com/jobs/backend-developer-2,720000
+Python Developer,SoftSprint,Ahmedabad,₹680000 per year,Write Python services and scripts.,2026-05-03,https://example.com/jobs/python-developer-3,680000
+Backend Developer,ServerRoot,Pune,₹760000 per year,Support distributed backend systems.,2026-05-03,https://example.com/jobs/backend-developer-3,760000
+Python Developer,AlgoCraft,Bangalore,₹710000 per year,Create Python data tooling.,2026-05-04,https://example.com/jobs/python-developer-4,710000
+Python Developer,AutoScale,Remote,₹730000 per year,Automate internal developer tooling.,2026-05-05,https://example.com/jobs/python-developer-5,730000
+Backend Developer,API Forge,Gurgaon,₹770000 per year,Build resilient backend endpoints.,2026-05-05,https://example.com/jobs/backend-developer-4,770000

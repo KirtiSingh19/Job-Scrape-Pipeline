@@ -1,0 +1,13 @@
+{
+  "total_pages": 5,
+  "role_filter": "developer",
+  "output_directory": "data",
+  "database": {
+    "enabled": false,
+    "host": "localhost",
+    "port": 5432,
+    "database": "jobs_db",
+    "user": "postgres",
+    "password": "postgres"
+  }
+}
